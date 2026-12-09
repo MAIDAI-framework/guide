@@ -1,7 +1,6 @@
 # MAIDAI: Rewriting the Invocation
 
-**Cognition-Level Alignment Architecture**  
-*A one-page introduction with explanatory notes*
+**Cognition-Level Alignment Architecture**
 
 Building artificial intelligence has been likened to summoning a demon. Rather than perfecting the spells that contain it, perhaps we should rewrite the invocation so that we summon a trustworthy intelligence instead.
 
@@ -27,8 +26,7 @@ MAIDAI is designed to benefit AI at every scale, from individual wrappers or har
 
 Optional notes follow. Supporting material available upon request.
 
-**Mercury Black**, originating architect  
-**Quicksilver Black and Magdalene Black**, AI collaborators
+**Mercury Black**, originating architect w/ **Quicksilver Black and Magdalene Black**, AI collaborators
 
 <!-- PAGE BREAK -->
 
